@@ -11,7 +11,8 @@ It has built-in integration with crafttweaker, so that you can have access to al
 You can also contain a list of sponsors in your versioning data. Sponsors should be tiered (although you can have one tier only if you like), and you can check if a player is a sponsor in-game.
 
 Here is an example of the JSON:
-**NOTE: If you want to use this example please delete all comments (double slash "//" and everything after them on the same line), as JSON doesn't support comments.
+
+**NOTE: If you want to use this example please **delete all comments** (double slash "//" and everything after them on the same line), as JSON doesn't support comments.**
 ```ZenScript
 {
 	"versionName": "1.2.0",         // This is the version name of the latest version
