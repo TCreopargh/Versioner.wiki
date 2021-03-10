@@ -12,7 +12,7 @@ You can also contain a list of sponsors in your versioning data. Sponsors should
 
 Here is an example of the JSON:
 **NOTE: If you want to use this example please delete all comments (double slash "//" and everything after them on the same line), as JSON doesn't support comments.
-```JSON
+```HJSON
 {
 	"versionName": "1.2.0",         // This is the version name of the latest version
 	"versionCode": 20,              // Version code is used to compare versions. Bigger version code = newer version. If you don't include this, versionName will be used to compare versions but it might not be accurate
