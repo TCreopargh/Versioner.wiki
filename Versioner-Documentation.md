@@ -1,6 +1,10 @@
 More detailed documentations will be added soon, here's what you can do with this mod:
 
-You need to have a JSON file that contains versioning data (see below) somewhere accessible on the Internet. (It should be easy to update at any time, and should be raw text). The mod will connect to that link when the game starts, and read all of its info.
+You need to have a JSON file that contains versioning data (see below) somewhere accessible on the Internet.
+
+The link of it should be defined in the versionDataURL field of versioner.cfg in your config folder.
+
+(It should be easy to update at any time, and should be raw text). The mod will connect to that link when the game starts, and read all of its info.
 
 Once all of them are set up, if the local version is behind the version defined in the json, the mod will notify players to update the modpack.
 
