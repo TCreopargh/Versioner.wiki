@@ -24,6 +24,7 @@ Here is an example of the JSON:
 	"versionFormat": "%versionName%",    //You can use %variable_name% format to represent a variable. All other fields in the JSON that are not list or object are variables.
 	"sponsors": [{                 // A sponsors object consists of an array of sponsor objects
 			"category": "gold",
+	                "displayName": "sponsors.test",        // You can use translation keys here, this will be the name that's actually displayed
 			"titleFormat": ["GOLD", "BOLD"],       // How to display the category title in game. View Minecraft's format codes for all available options.
 			"sponsorFormat": ["GOLD"],
 			"sponsors": [{
